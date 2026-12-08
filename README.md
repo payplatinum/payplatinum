@@ -1,17 +1,29 @@
 # Eugene Filippovsky
 
-I run an IT company and work as a CIO. At Micronix I write about IT strategy, management, enterprise AI, and robotics. I explore how companies choose technologies and turn engineering experiments into working systems.
+I run Virtek and serve as a Chief Information Officer (CIO). My remit covers IT strategy, investment, enterprise architecture, digital transformation and the adoption of enterprise AI. On Micronix I publish the decisions, trade-offs and evidence behind this work. [About me](https://micronix.info/en/about/) · [Virtek](https://virtek.pro/)
 
-[Micronix](https://micronix.info/en/) · [CIO and CTO decisions](https://micronix.info/en/management/#cto-decisions) · [Contact](https://micronix.info/en/contact/)
+## When to get in touch
 
-## Projects and working materials
+- **Agree on IT investment priorities.** Turn competing requests into a portfolio the owner and board can evaluate against business outcomes, capacity and risk.
+- **Decide whether an AI pilot should scale.** Set quality and human review requirements, define acceptable errors, and measure cost per accepted task.
+- **Modernise critical systems.** Decide what to replace first and set the requirements for continuity, recovery and supplier exit.
 
-| Repository | What you can use |
-| --- | --- |
-| [Micronix Experiments](https://github.com/payplatinum/micronix-experiments) | Run the same SaaS workload across three isolation designs, calculate the minimum surcharge, and reproduce the worked examples on technical debt, internal platforms, and due diligence. |
-| [Micronix Robot Dataset](https://github.com/payplatinum/micronix-robot-dataset) | Download dated CSV snapshots of robot specifications with sources, configurations, and review dates. |
-| [Micronix CIO Playbooks](https://github.com/payplatinum/micronix-cio-playbooks) | Use decision templates for pricing SaaS isolation, prioritising technical debt, piloting an internal platform, and evaluating an acquisition. |
+Tell me which decision you face and what constraints matter. [Discuss an IT decision](https://micronix.info/en/contact/)
 
-I also maintain [Micronix Atlas](https://micronix.info/en/atlas/), a map connecting technologies, projects, and experiments. You can read the [engineering notes](https://micronix.info/en/notes/) and [laboratory journal](https://micronix.info/en/lab/) on the site.
+## Selected CIO cases
 
-[Материалы на русском](https://micronix.info/management/#cto-decisions) · [LinkedIn](https://www.linkedin.com/in/eugene-f-b01b15172)
+- **Board-level IT strategy.** I worked with the owner and board on investment, architecture and risk. The common IT operating model covered roughly 30 organisations. [IT strategy case](https://micronix.info/en/projects/cio-board-level-it-strategy/)
+- **Operational resilience.** I led the architecture and recovery programme for a distributed IT estate with two data centres and more than 2,200 TB of data. Total unplanned downtime across critical services fell by 40% over the programme. [Infrastructure case](https://micronix.info/en/projects/resilient-distributed-infrastructure/)
+- **Enterprise AI governance.** A document comparison run exposed false matches. The next pilot was scoped around answer acceptance, human review, and cost per accepted task. [AI platform case](https://micronix.info/en/projects/governed-corporate-ai-platform/)
+
+## Working materials
+
+- **Decision templates.** Record the assumptions, evidence and owner behind a SaaS price, a technical debt decision, an internal platform pilot or an acquisition review. [Micronix CIO Playbooks](https://github.com/payplatinum/micronix-cio-playbooks)
+- **Reproducible calculations.** Rerun the worked examples and test how changes in demand, costs or support affect the decision. [Micronix Experiments](https://github.com/payplatinum/micronix-experiments)
+- **Robot specifications.** Compare dated catalog snapshots with sources, review dates and configuration details. [Micronix Robot Dataset](https://github.com/payplatinum/micronix-robot-dataset)
+
+## На русском
+
+Руковожу ИТ-компанией Virtek и совмещаю это с практикой директора по информационным технологиям (CIO). Ко мне можно обратиться, если нужно согласовать ИТ-инвестиции, решить, готов ли пилот ИИ к масштабированию, или обновить критичные системы и обеспечить восстановление. [Кейсы CIO](https://micronix.info/projects/?kind=cio) · [Обсудить задачу](https://micronix.info/contact/)
+
+[Micronix](https://micronix.info/en/) · [LinkedIn](https://www.linkedin.com/in/eugene-f-b01b15172)
